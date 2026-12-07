@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>7e2-TV-hth.title</key>
+	<string>每 4 小时</string>
+	<key>7gV-gL-Nue.title</key>
+	<string>每 8 小时</string>
+	<key>BJB-pP-mhQ.title</key>
+	<string>文章内容：</string>
+	<key>CgU-dE-Qtb.title</key>
+	<string>浏览器：</string>
+	<key>EMq-9M-zTJ.title</key>
+	<string>按住 Shift 键可执行相反的操作。</string>
+	<key>Eth-o0-pWM.title</key>
+	<string>Safari 扩展：</string>
+	<key>F7c-lm-g97.title</key>
+	<string>刷新订阅源：</string>
+	<key>GUo-0M-xMc.title</key>
+	<string>启用 JavaScript</string>
+	<key>ObP-qK-qDJ.title</key>
+	<string>Safari</string>
+	<key>Qjt-qr-WER.title</key>
+	<string>每小时</string>
+	<key>SkZ-tE-blK.title</key>
+	<string>在默认新闻阅读器中打开订阅源</string>
+	<key>doa-Wq-4Uq.title</key>
+	<string>仅手动</string>
+	<key>g2Q-oq-h2P.title</key>
+	<string>部分内容（例如视频及嵌入的社交媒体帖子）可能需要 JavaScript 才能正常显示。</string>
+	<key>o1h-xo-elW.title</key>
+	<string>每 2 小时</string>
+	<key>rZU-Tg-xwo.title</key>
+	<string>每 30 分钟</string>
+	<key>t0a-LN-rCv.title</key>
+	<string>在浏览器后台打开网页</string>
+	<key>uC1-cL-sHw.title</key>
+	<string>显示</string>
+	<key>uC2-cL-dSh.title</key>
+	<string>显示圆点</string>
+	<key>uC3-cL-hDn.title</key>
+	<string>隐藏</string>
+	<key>uvx-O8-HvU.title</key>
+	<string>在 NetNewsWire 中打开订阅源</string>
+	<key>wAn-gW-UJc.title</key>
+	<string>未读数量：</string>
+</dict>
+</plist>

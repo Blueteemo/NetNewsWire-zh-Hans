@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>7ot-Ev-JTY.title</key>
+	<string>发送崩溃日志</string>
+	<key>O6E-xl-G55.title</key>
+	<string>为帮助我们修复崩溃问题，请点按“发送崩溃日志”。下方是将发送给 Brent 的文本，不会发送其他信息。</string>
+	<key>QvC-M9-y7g.title</key>
+	<string>崩溃日志报告器</string>
+	<key>gzj-Vz-pdb.title</key>
+	<string>不发送</string>
+	<key>hsB-Hx-Fgs.title</key>
+	<string>自动发送崩溃报告</string>
+	<key>k6r-PA-hYf.title</key>
+	<string>发现 NetNewsWire 崩溃日志</string>
+	<key>mMg-qO-UGu.title</key>
+	<string>隐私政策</string>
+	<key>nou-5k-c1U.title</key>
+	<string>你可以让 NetNewsWire 自动发送崩溃日志，以后就不会显示此窗口。也可以在设置的“高级”页面开启或关闭此选项。</string>
+</dict>
+</plist>

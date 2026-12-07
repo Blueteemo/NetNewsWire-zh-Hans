@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>tlB-fA-0c1.title</key>
+	<string>在标题上方显示订阅源名称和日期</string>
+	<key>tlB-fR-0c1.title</key>
+	<string>淡化已读文章</string>
+	<key>tlB-sP-0c1.title</key>
+	<string>显示分隔线</string>
+	<key>tlL-fI-0c1.title</key>
+	<string>订阅源图标：</string>
+	<key>tlL-fS-0c1.title</key>
+	<string>订阅源图标大小：</string>
+	<key>tlL-ln-0c1.title</key>
+	<string>行</string>
+	<key>tlL-nL-0c1.title</key>
+	<string>行数：</string>
+	<key>tlL-tH-0c1.title</key>
+	<string>缩略图：</string>
+	<key>tlL-tX-0c1.title</key>
+	<string>文字大小：</string>
+	<key>tlM-fD-0m0.title</key>
+	<string>自动</string>
+	<key>tlM-fD-0m1.title</key>
+	<string>始终</string>
+	<key>tlM-fD-0m2.title</key>
+	<string>从不</string>
+	<key>tlM-fS-0m1.title</key>
+	<string>小</string>
+	<key>tlM-fS-0m2.title</key>
+	<string>中</string>
+	<key>tlM-fS-0m3.title</key>
+	<string>大</string>
+	<key>tlM-nL-0m1.title</key>
+	<string>1</string>
+	<key>tlM-nL-0m2.title</key>
+	<string>2</string>
+	<key>tlM-nL-0m3.title</key>
+	<string>3</string>
+	<key>tlM-nL-0m4.title</key>
+	<string>4</string>
+	<key>tlM-nL-0m5.title</key>
+	<string>5</string>
+	<key>tlM-nL-0m6.title</key>
+	<string>6</string>
+	<key>tlM-tS-0m0.title</key>
+	<string>无</string>
+	<key>tlM-tS-0m1.title</key>
+	<string>小</string>
+	<key>tlM-tS-0m2.title</key>
+	<string>大</string>
+	<key>tlM-tX-0m1.title</key>
+	<string>小</string>
+	<key>tlM-tX-0m2.title</key>
+	<string>中</string>
+	<key>tlM-tX-0m3.title</key>
+	<string>大</string>
+	<key>tlM-tX-0m4.title</key>
+	<string>特大</string>
+	<key>tlM-tX-0m5.title</key>
+	<string>超特大</string>
+	<key>tlN-cL-0c1.title</key>
+	<string>订阅源图标大小、缩略图、行数和分隔线仅适用于标准布局。</string>
+	<key>tlN-fD-0c1.title</key>
+	<string>自动模式会显示文件夹、智能订阅源及带头像的作者的图标。</string>
+	<key>tlN-fT-0c1.title</key>
+	<string>显示完整标题，最多 12 行。</string>
+	<key>tlR-fT-0c1.title</key>
+	<string>完整标题，无预览</string>
+	<key>tlR-tP-0c1.title</key>
+	<string>标题及预览，共</string>
+</dict>
+</plist>

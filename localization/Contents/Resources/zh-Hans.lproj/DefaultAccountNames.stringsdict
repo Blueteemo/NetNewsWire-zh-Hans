@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>account.name.on-my-device</key>
+	<dict>
+		<key>NSStringDeviceSpecificRuleType</key>
+		<dict>
+			<key>appletv</key>
+			<string>在我的 Apple TV 上</string>
+			<key>applevision</key>
+			<string>在我的 Apple Vision 上</string>
+			<key>applewatch</key>
+			<string>在我的 Apple Watch 上</string>
+			<key>ipad</key>
+			<string>在我的 iPad 上</string>
+			<key>iphone</key>
+			<string>在我的 iPhone 上</string>
+			<key>ipod</key>
+			<string>在我的 iPod 上</string>
+			<key>mac</key>
+			<string>在我的 Mac 上</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

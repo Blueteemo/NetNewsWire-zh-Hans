@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Adding feed</key>
+	<string>正在添加订阅源</string>
+	<key>Avatars</key>
+	<string>头像</string>
+	<key>Cleaning up iCloud records</key>
+	<string>正在清理 iCloud 记录</string>
+	<key>Creating folder</key>
+	<string>正在创建文件夹</string>
+	<key>Downloading avatar %@</key>
+	<string>正在下载头像 %@</string>
+	<key>Downloading favicon %@</key>
+	<string>正在下载网站图标 %@</string>
+	<key>Downloading image %@</key>
+	<string>正在下载图像 %@</string>
+	<key>Downloading metadata %@</key>
+	<string>正在下载元数据 %@</string>
+	<key>Downloading thumbnail %@</key>
+	<string>正在下载缩略图 %@</string>
+	<key>Exporting OPML</key>
+	<string>正在导出 OPML</string>
+	<key>Favicons</key>
+	<string>网站图标</string>
+	<key>Feed Finder</key>
+	<string>订阅源查找器</string>
+	<key>Feed Images</key>
+	<string>订阅源图像</string>
+	<key>Feed redirect</key>
+	<string>订阅源重定向</string>
+	<key>Fetching %@</key>
+	<string>正在获取 %@</string>
+	<key>Fetching article IDs</key>
+	<string>正在获取文章 ID</string>
+	<key>Fetching iCloud stats</key>
+	<string>正在获取 iCloud 统计</string>
+	<key>Finding feed %@</key>
+	<string>正在查找订阅源 %@</string>
+	<key>HTML Metadata</key>
+	<string>HTML 元数据</string>
+	<key>Importing OPML</key>
+	<string>正在导入 OPML</string>
+	<key>Moving feed</key>
+	<string>正在移动订阅源</string>
+	<key>Receiving sync notification</key>
+	<string>正在接收同步通知</string>
+	<key>Refresh all</key>
+	<string>全部刷新</string>
+	<key>Refreshing articles</key>
+	<string>正在刷新文章</string>
+	<key>Refreshing feed list</key>
+	<string>正在刷新订阅源列表</string>
+	<key>Refreshing feed: %@</key>
+	<string>正在刷新订阅源：%@</string>
+	<key>Refreshing missing articles</key>
+	<string>正在刷新缺失的文章</string>
+	<key>Refreshing statuses</key>
+	<string>正在刷新状态</string>
+	<key>Removing feed</key>
+	<string>正在移除订阅源</string>
+	<key>Removing folder</key>
+	<string>正在移除文件夹</string>
+	<key>Renaming feed</key>
+	<string>正在重新命名订阅源</string>
+	<key>Renaming folder</key>
+	<string>正在重新命名文件夹</string>
+	<key>Restoring feed</key>
+	<string>正在恢复订阅源</string>
+	<key>Restoring folder</key>
+	<string>正在恢复文件夹</string>
+	<key>Scanning iCloud article records</key>
+	<string>正在扫描 iCloud 文章记录</string>
+	<key>Scanning iCloud status records</key>
+	<string>正在扫描 iCloud 状态记录</string>
+	<key>Sending statuses</key>
+	<string>正在发送状态</string>
+	<key>Subscribing to feed</key>
+	<string>正在订阅订阅源</string>
+	<key>Subscribing to zone changes</key>
+	<string>正在订阅区域变更</string>
+	<key>Thumbnails</key>
+	<string>缩略图</string>
+	<key>Vacuuming database</key>
+	<string>正在压缩数据库</string>
+	<key>Validating credentials</key>
+	<string>正在验证登录凭据</string>
+</dict>
+</plist>

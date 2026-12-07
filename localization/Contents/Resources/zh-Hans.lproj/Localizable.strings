@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ of %@</key>
+	<string>%1$@ / %2$@</string>
+	<key>%d of %d</key>
+	<string>%1$d / %2$d</string>
+	<key>%d unread</key>
+	<string>%d 篇未读</string>
+	<key>%i Unread</key>
+	<string>%i 篇未读</string>
+	<key>%lld months</key>
+	<string>%lld 个月</string>
+	<key>(No Text)</key>
+	<string>（无文本）</string>
+	<key>(last downloaded %@)</key>
+	<string>（上次下载：%@）</string>
+	<key>A to Z</key>
+	<string>A 到 Z</string>
+	<key>A web browser will open the Feedly login for you to authorize access.</key>
+	<string>将打开浏览器中的 Feedly 登录页面，以便你授权访问。</string>
+	<key>API URL: https://fresh.rss.net/api/greader.php</key>
+	<string>API URL: https://fresh.rss.net/api/greader.php</string>
+	<key>About NetNewsWire</key>
+	<string>关于 NetNewsWire</string>
+	<key>Account</key>
+	<string>账户</string>
+	<key>Account Error</key>
+	<string>账户错误</string>
+	<key>Account Stats</key>
+	<string>账户统计</string>
+	<key>Account Stats Help</key>
+	<string>账户统计帮助</string>
+	<key>Accounts</key>
+	<string>账户</string>
+	<key>Actions</key>
+	<string>操作</string>
+	<key>Active</key>
+	<string>启用</string>
+	<key>Activity Log</key>
+	<string>活动日志</string>
+	<key>Activity Log Help</key>
+	<string>活动日志帮助</string>
+	<key>Activity may contain feed URLs and other information you may not want to share publicly.</key>
+	<string>活动记录可能包含订阅源 URL 及其他不宜公开的信息。</string>
+	<key>Add</key>
+	<string>添加</string>
+	<key>Add ${url} to ${accountName}</key>
+	<string>将 ${url} 添加到 ${accountName}</string>
+	<key>Add Account</key>
+	<string>添加账户</string>
+	<key>Add Feed</key>
+	<string>添加订阅源</string>
+	<key>Add Folder</key>
+	<string>添加文件夹</string>
+	<key>Add Item</key>
+	<string>添加项目</string>
+	<key>Add NetNewsWire News Feed</key>
+	<string>添加 NetNewsWire 新闻订阅源</string>
+	<key>Add an account by clicking the + button.</key>
+	<string>点击 + 按钮添加账户。</string>
+	<key>Adding %@ to NetNewsWire.</key>
+	<string>正在将 %@ 添加到 NetNewsWire。</string>
+	<key>Adds a feed to NetNewsWire.</key>
+	<string>将订阅源添加到 NetNewsWire。</string>
+	<key>Advanced</key>
+	<string>高级</string>
+	<key>All Articles</key>
+	<string>所有文章</string>
+	<key>All Unread</key>
+	<string>所有未读</string>
+	<key>Already added</key>
+	<string>已添加</string>
+	<key>Always</key>
+	<string>始终</string>
+	<key>Always Use Reader View</key>
+	<string>始终使用阅读器视图</string>
+	<key>Appearance</key>
+	<string>外观</string>
+	<key>Are you sure you want to delete %d feeds?</key>
+	<string>确定要删除这 %d 个订阅源吗？</string>
+	<key>Are you sure you want to delete the %d selected items?</key>
+	<string>确定要删除选中的 %d 个项目吗？</string>
+	<key>Are you sure you want to delete the account “%@”? This cannot be undone.</key>
+	<string>确定要删除账户“%@”吗？此操作无法撤销。</string>
+	<key>Are you sure you want to delete the feed “%@”?</key>
+	<string>确定要删除订阅源“%@”吗？</string>
+	<key>Are you sure you want to delete the feed ”%@”?</key>
+	<string>确定要删除订阅源“%@”吗？</string>
+	<key>Are you sure you want to delete the theme “%@”?</key>
+	<string>确定要删除主题“%@”吗？</string>
+	<key>Are you sure you want to delete the “%@” feed?</key>
+	<string>确定要删除订阅源“%@”吗？</string>
+	<key>Are you sure you want to delete the “%@” folder?</key>
+	<string>确定要删除文件夹“%@”吗？</string>
+	<key>Are you sure you want to remove this account? NetNewsWire will no longer be able to access articles and feeds unless the account is added again.</key>
+	<string>确定要移除此账户吗？除非重新添加账户，否则 NetNewsWire 将无法访问其中的文章和订阅源。</string>
+	<key>Are you sure you want to remove this account? This cannot be undone.</key>
+	<string>确定要移除此账户吗？此操作无法撤销。</string>
+	<key>Article</key>
+	<string>文章</string>
+	<key>Article Content Records</key>
+	<string>文章内容记录</string>
+	<key>Article Search</key>
+	<string>文章搜索</string>
+	<key>Article Theme</key>
+	<string>文章主题</string>
+	<key>Articles</key>
+	<string>文章</string>
+	<key>Ascending</key>
+	<string>升序</string>
+	<key>Author‘s website:</key>
+	<string>作者网站：</string>
+	<key>Author’s website:
+%@</key>
+	<string>作者网站：
+%@</string>
+	<key>Automatic</key>
+	<string>自动</string>
+	<key>Behavior</key>
+	<string>行为</string>
+	<key>Bug Tracker</key>
+	<string>问题反馈</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Canceled.</key>
+	<string>已取消。</string>
+	<key>Can’t Add iCloud Account</key>
+	<string>无法添加 iCloud 账户</string>
+	<key>Can’t add a feed because no feed was found.</key>
+	<string>未找到订阅源，无法添加。</string>
+	<key>Can’t add this feed because of a download error: “%@”</key>
+	<string>下载出错，无法添加此订阅源：“%@”</string>
+	<key>Can’t add this feed because you’ve already added it in %@.</key>
+	<string>你已在 %@ 中添加此订阅源。</string>
+	<key>Can’t add this feed because you’ve already added it.</key>
+	<string>此订阅源已添加。</string>
+	<key>Choose Folder</key>
+	<string>选择文件夹</string>
+	<key>Choose a Subscriptions.plist file:</key>
+	<string>选择 Subscriptions.plist 文件：</string>
+	<key>Choose a location for the exported OPML file.</key>
+	<string>选择导出 OPML 文件的位置。</string>
+	<key>Choose an account to receive the imported feeds and folders</key>
+	<string>选择接收导入订阅源和文件夹的账户</string>
+	<key>Choose an account type to add…</key>
+	<string>选择要添加的账户类型…</string>
+	<key>Choose an account with the subscriptions to export</key>
+	<string>选择要导出订阅的账户</string>
+	<key>Clean Up</key>
+	<string>清理</string>
+	<key>Clean Up iCloud Records</key>
+	<string>清理 iCloud 记录</string>
+	<key>Clean Up…</key>
+	<string>清理…</string>
+	<key>Cleanup canceled.</key>
+	<string>已取消清理。</string>
+	<key>Cleanup failed to complete, but you may be able to clean up more if you wait a few minutes and try again.</key>
+	<string>清理未完成，稍等几分钟后重试可能可以清理更多内容。</string>
+	<key>Cleanup failed to complete, but you may be able to clean up more if you wait a few minutes and try again.
+
+Click Refresh to see your updated stats.</key>
+	<string>清理未完成，稍等几分钟后重试可能可以清理更多内容。
+
+点击“刷新”查看最新统计。</string>
+	<key>Cleanup progress</key>
+	<string>清理进度</string>
+	<key>Close</key>
+	<string>关闭</string>
+	<key>Close Image</key>
+	<string>关闭图像</string>
+	<key>Collapse</key>
+	<string>折叠</string>
+	<key>Collapsed</key>
+	<string>已折叠</string>
+	<key>Color Palette</key>
+	<string>调色板</string>
+	<key>Completed</key>
+	<string>已完成</string>
+	<key>Confirm Mark All as Read</key>
+	<string>全部标为已读前确认</string>
+	<key>Continue</key>
+	<string>继续</string>
+	<key>Copy</key>
+	<string>拷贝</string>
+	<key>Copy Article URL</key>
+	<string>拷贝文章 URL</string>
+	<key>Copy Contents</key>
+	<string>拷贝内容</string>
+	<key>Copy External URL</key>
+	<string>拷贝外部 URL</string>
+	<key>Copy Feed URL</key>
+	<string>拷贝订阅源 URL</string>
+	<key>Copy Home Page URL</key>
+	<string>拷贝主页 URL</string>
+	<key>Couldn’t complete the iCloud scan because of an error:</key>
+	<string>发生错误，无法完成 iCloud 扫描：</string>
+	<key>Couldn’t find a place to add the feed.</key>
+	<string>找不到可添加此订阅源的位置。</string>
+	<key>Create a local account on your Mac.</key>
+	<string>在 Mac 上创建本地账户。</string>
+	<key>Credentials</key>
+	<string>登录凭据</string>
+	<key>Current Activity</key>
+	<string>当前活动</string>
+	<key>Current Activity Help</key>
+	<string>当前活动帮助</string>
+	<key>Dark</key>
+	<string>深色</string>
+	<key>Databases</key>
+	<string>数据库</string>
+	<key>Date</key>
+	<string>日期</string>
+	<key>Deactivate</key>
+	<string>停用</string>
+	<key>Default</key>
+	<string>默认</string>
+	<key>Delete</key>
+	<string>删除</string>
+	<key>Delete Feed</key>
+	<string>删除订阅源</string>
+	<key>Delete Feeds</key>
+	<string>删除订阅源</string>
+	<key>Delete Feeds and Folders</key>
+	<string>删除订阅源和文件夹</string>
+	<key>Delete Folder</key>
+	<string>删除文件夹</string>
+	<key>Delete Folders</key>
+	<string>删除文件夹</string>
+	<key>Delete Items</key>
+	<string>删除项目</string>
+	<key>Delete Theme?</key>
+	<string>删除主题？</string>
+	<key>Delete “%@”?</key>
+	<string>删除“%@”？</string>
+	<key>Deleting read content records…</key>
+	<string>正在删除已读内容记录…</string>
+	<key>Deleting unread content records…</key>
+	<string>正在删除未读内容记录…</string>
+	<key>Descending</key>
+	<string>降序</string>
+	<key>Dinosaurs</key>
+	<string>长期未更新</string>
+	<key>Dinosaurs Help</key>
+	<string>长期未更新帮助</string>
+	<key>Dismiss</key>
+	<string>关闭</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Don’t have a BazQux account?</key>
+	<string>没有 BazQux 账户？</string>
+	<key>Don’t have a FreshRSS instance?</key>
+	<string>没有 FreshRSS 实例？</string>
+	<key>Don’t have a The Old Reader account?</key>
+	<string>没有 The Old Reader 账户？</string>
+	<key>Don’t have an Inoreader account?</key>
+	<string>没有 Inoreader 账户？</string>
+	<key>Download Error</key>
+	<string>下载错误</string>
+	<key>Downloading avatar</key>
+	<string>正在下载头像</string>
+	<key>Downloading favicon</key>
+	<string>正在下载网站图标</string>
+	<key>Downloading image</key>
+	<string>正在下载图像</string>
+	<key>Downloading metadata</key>
+	<string>正在下载元数据</string>
+	<key>Downloading thumbnail</key>
+	<string>正在下载缩略图</string>
+	<key>Duplicate Theme</key>
+	<string>复制主题</string>
+	<key>Email</key>
+	<string>电子邮件</string>
+	<key>Enable Notifications</key>
+	<string>启用通知</string>
+	<key>Enable Notifications in Settings</key>
+	<string>在设置中启用通知</string>
+	<key>Error</key>
+	<string>错误</string>
+	<key>Error - Reader View</key>
+	<string>错误 - 阅读器视图</string>
+	<key>Error Log</key>
+	<string>错误日志</string>
+	<key>Error Log Help</key>
+	<string>错误日志帮助</string>
+	<key>Errors may contain feed URLs and other information you may not want to share publicly.</key>
+	<string>错误日志可能包含订阅源 URL 及其他不宜公开的信息。</string>
+	<key>Every 2 Hours</key>
+	<string>每 2 小时</string>
+	<key>Every 30 Minutes</key>
+	<string>每 30 分钟</string>
+	<key>Every 4 Hours</key>
+	<string>每 4 小时</string>
+	<key>Every 8 Hours</key>
+	<string>每 8 小时</string>
+	<key>Every Hour</key>
+	<string>每小时</string>
+	<key>Expand</key>
+	<string>展开</string>
+	<key>Expanded</key>
+	<string>已展开</string>
+	<key>Export OPML</key>
+	<string>导出 OPML</string>
+	<key>Export Subscriptions</key>
+	<string>导出订阅</string>
+	<key>Export to:</key>
+	<string>导出到：</string>
+	<key>Extra Extra Large</key>
+	<string>超特大</string>
+	<key>Extra Large</key>
+	<string>特大</string>
+	<key>Fade Read Articles</key>
+	<string>淡化已读文章</string>
+	<key>Failed</key>
+	<string>失败</string>
+	<key>Favicons</key>
+	<string>网站图标</string>
+	<key>Feed</key>
+	<string>订阅源</string>
+	<key>Feed Icon Size</key>
+	<string>订阅源图标大小</string>
+	<key>Feed Icons</key>
+	<string>订阅源图标</string>
+	<key>Feed Inspector</key>
+	<string>订阅源检查器</string>
+	<key>Feed Name and Date Above Title</key>
+	<string>在标题上方显示订阅源名称和日期</string>
+	<key>Feeds</key>
+	<string>订阅源</string>
+	<key>Fetching</key>
+	<string>正在获取</string>
+	<key>Filter Read Articles</key>
+	<string>筛除已读文章</string>
+	<key>Filter Read Feeds</key>
+	<string>筛除已读订阅源</string>
+	<key>Find Out More</key>
+	<string>了解更多</string>
+	<key>Find in Article</key>
+	<string>在文章中查找</string>
+	<key>Find out more</key>
+	<string>了解更多</string>
+	<key>Finding feed</key>
+	<string>正在查找订阅源</string>
+	<key>Finding feed…</key>
+	<string>正在查找订阅源…</string>
+	<key>First Unread</key>
+	<string>第一篇未读文章</string>
+	<key>Folder</key>
+	<string>文件夹</string>
+	<key>Folder Inspector</key>
+	<string>文件夹检查器</string>
+	<key>Folders</key>
+	<string>文件夹</string>
+	<key>Folders, smart feeds, and authors with avatars</key>
+	<string>文件夹、智能订阅源及带头像的作者</string>
+	<key>Full Screen Articles</key>
+	<string>全屏显示文章</string>
+	<key>Full Title, No Preview</key>
+	<string>完整标题，无预览</string>
+	<key>General</key>
+	<string>通用</string>
+	<key>Get Feed Info</key>
+	<string>显示订阅源简介</string>
+	<key>Get Info</key>
+	<string>显示简介</string>
+	<key>Go To All Unread</key>
+	<string>前往所有未读</string>
+	<key>Go To Settings</key>
+	<string>前往设置</string>
+	<key>Go To Starred</key>
+	<string>前往星标文章</string>
+	<key>Go To Today</key>
+	<string>前往今天</string>
+	<key>Go to Feed</key>
+	<string>前往订阅源</string>
+	<key>Grayscale Feed Icons</key>
+	<string>灰度订阅源图标</string>
+	<key>Group by Feed</key>
+	<string>按订阅源分组</string>
+	<key>Help</key>
+	<string>帮助</string>
+	<key>Help — opens in browser</key>
+	<string>帮助（在浏览器中打开）</string>
+	<key>Here</key>
+	<string>此处</string>
+	<key>Hide</key>
+	<string>隐藏</string>
+	<key>Hide Read Articles</key>
+	<string>隐藏已读文章</string>
+	<key>Hide Read Feeds</key>
+	<string>隐藏已读订阅源</string>
+	<key>Hide Sidebar</key>
+	<string>隐藏边栏</string>
+	<key>Hide Status Bar</key>
+	<string>隐藏状态栏</string>
+	<key>Hide Theme Menu in Status Bar</key>
+	<string>隐藏状态栏中的主题菜单</string>
+	<key>How to Optimize iCloud Syncing</key>
+	<string>如何优化 iCloud 同步</string>
+	<key>Import Failed</key>
+	<string>导入失败</string>
+	<key>Import Subscriptions</key>
+	<string>导入订阅</string>
+	<key>Import Theme</key>
+	<string>导入主题</string>
+	<key>Inspector</key>
+	<string>检查器</string>
+	<key>Install Theme</key>
+	<string>安装主题</string>
+	<key>Install theme “%@” by %@?</key>
+	<string>安装由 %2$@ 制作的主题“%1$@”？</string>
+	<key>Invalid API URL.</key>
+	<string>API URL 无效。</string>
+	<key>Invalid email/password combination.</key>
+	<string>电子邮件地址或密码不正确。</string>
+	<key>Invalid username/password combination.</key>
+	<string>用户名或密码不正确。</string>
+	<key>JavaScript</key>
+	<string>JavaScript</string>
+	<key>Keyboard Shortcuts</key>
+	<string>键盘快捷键</string>
+	<key>Keychain error while storing credentials.</key>
+	<string>存储登录凭据时发生钥匙串错误。</string>
+	<key>Large</key>
+	<string>大</string>
+	<key>Last Article</key>
+	<string>最近文章</string>
+	<key>Last Response</key>
+	<string>最近响应</string>
+	<key>Layout</key>
+	<string>布局</string>
+	<key>Light</key>
+	<string>浅色</string>
+	<key>Lines</key>
+	<string>行</string>
+	<key>Link:</key>
+	<string>链接：</string>
+	<key>Local</key>
+	<string>本地</string>
+	<key>Local accounts do not sync feeds across devices</key>
+	<string>本地账户不会跨设备同步订阅源</string>
+	<key>Local accounts do not sync your feeds across devices.</key>
+	<string>本地账户不会跨设备同步订阅源。</string>
+	<key>Manually</key>
+	<string>手动</string>
+	<key>Mark Above as Read</key>
+	<string>将上方文章标为已读</string>
+	<key>Mark All as Read</key>
+	<string>全部标为已读</string>
+	<key>Mark All as Read in “%@”</key>
+	<string>将“%@”中的文章全部标为已读</string>
+	<key>Mark Article Unread</key>
+	<string>将文章标为未读</string>
+	<key>Mark As Read</key>
+	<string>标为已读</string>
+	<key>Mark Below as Read</key>
+	<string>将下方文章标为已读</string>
+	<key>Mark Read</key>
+	<string>标为已读</string>
+	<key>Mark Starred</key>
+	<string>添加星标</string>
+	<key>Mark Unread</key>
+	<string>标为未读</string>
+	<key>Mark Unstarred</key>
+	<string>取消星标</string>
+	<key>Mark as Read</key>
+	<string>标为已读</string>
+	<key>Mark as Starred</key>
+	<string>添加星标</string>
+	<key>Mark as Unread</key>
+	<string>标为未读</string>
+	<key>Mark as Unstarred</key>
+	<string>取消星标</string>
+	<key>Marked as Read</key>
+	<string>已标为已读</string>
+	<key>Marked as Unread</key>
+	<string>已标为未读</string>
+	<key>Medium</key>
+	<string>中</string>
+	<key>Menu: Go to Feed, Open Home Page, Copy Feed URL</key>
+	<string>菜单：前往订阅源、打开主页、拷贝订阅源 URL</string>
+	<key>More</key>
+	<string>更多</string>
+	<key>Multiple</key>
+	<string>多个</string>
+	<key>Multiple feeds</key>
+	<string>多个订阅源</string>
+	<key>Multiple folders</key>
+	<string>多个文件夹</string>
+	<key>Multiple selection</key>
+	<string>选中多个项目</string>
+	<key>Multiple smart feeds</key>
+	<string>多个智能订阅源</string>
+	<key>Name</key>
+	<string>名称</string>
+	<key>Name:</key>
+	<string>名称：</string>
+	<key>NetNewsWire 7 is dedicated to everyone working to save democracy in the United States and around the world.</key>
+	<string>谨以 NetNewsWire 7 献给所有在美国及世界各地为捍卫民主而努力的人们。</string>
+	<key>NetNewsWire Forum</key>
+	<string>NetNewsWire 论坛</string>
+	<key>NetNewsWire Help</key>
+	<string>NetNewsWire 帮助</string>
+	<key>NetNewsWire News</key>
+	<string>NetNewsWire 新闻</string>
+	<key>NetNewsWire will use your iCloud account to sync your subscriptions across your Mac and iOS devices.</key>
+	<string>NetNewsWire 将通过你的 iCloud 账户在 Mac 和 iOS 设备之间同步订阅。</string>
+	<key>Network error. Try again later.</key>
+	<string>网络错误，请稍后重试。</string>
+	<key>Never</key>
+	<string>从不</string>
+	<key>New Article Notifications</key>
+	<string>新文章通知</string>
+	<key>New Feed</key>
+	<string>新建订阅源</string>
+	<key>New Feed…</key>
+	<string>新建订阅源…</string>
+	<key>New Folder</key>
+	<string>新建文件夹</string>
+	<key>New Folder…</key>
+	<string>新建文件夹…</string>
+	<key>Newest Article on Top</key>
+	<string>最新文章在顶部</string>
+	<key>Next Article</key>
+	<string>下一篇文章</string>
+	<key>Next Unread</key>
+	<string>下一篇未读</string>
+	<key>Next Unread Article</key>
+	<string>下一篇未读文章</string>
+	<key>No Activity Logged</key>
+	<string>无活动记录</string>
+	<key>No Errors Logged</key>
+	<string>无错误记录</string>
+	<key>No current activity.</key>
+	<string>目前没有活动。</string>
+	<key>No dinosaurs</key>
+	<string>没有长期未更新的订阅源</string>
+	<key>No results</key>
+	<string>无结果</string>
+	<key>None</key>
+	<string>无</string>
+	<key>Not updated yet</key>
+	<string>尚未更新</string>
+	<key>Notifications</key>
+	<string>通知</string>
+	<key>Notifications Disabled</key>
+	<string>通知已停用</string>
+	<key>Notifications are not enabled</key>
+	<string>尚未启用通知</string>
+	<key>Notifications need to be enabled in the Settings app.</key>
+	<string>需要在“设置”App 中启用通知。</string>
+	<key>Notifications, Badge, Data, and More</key>
+	<string>通知、标记、数据及更多</string>
+	<key>Notify About New Articles</key>
+	<string>接收新文章通知</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>Oldest Article on Top</key>
+	<string>最早文章在顶部</string>
+	<key>Open</key>
+	<string>打开</string>
+	<key>Open Home Page</key>
+	<string>打开主页</string>
+	<key>Open In Browser</key>
+	<string>在浏览器中打开</string>
+	<key>Open Links in NetNewsWire</key>
+	<string>在 NetNewsWire 中打开链接</string>
+	<key>Open Settings</key>
+	<string>打开设置</string>
+	<key>Open Settings to configure iCloud and enable iCloud Drive.</key>
+	<string>打开设置以配置 iCloud 并启用 iCloud 云盘。</string>
+	<key>Open System Preferences</key>
+	<string>打开系统偏好设置</string>
+	<key>Open System Settings</key>
+	<string>打开系统设置</string>
+	<key>Open System Settings to configure iCloud and enable iCloud Drive.</key>
+	<string>打开系统设置以配置 iCloud 并启用 iCloud 云盘。</string>
+	<key>Open Theme Folder</key>
+	<string>打开主题文件夹</string>
+	<key>Open Themes Folder</key>
+	<string>打开主题文件夹</string>
+	<key>Open Themes Gallery</key>
+	<string>打开主题库</string>
+	<key>Open in Browser</key>
+	<string>在浏览器中打开</string>
+	<key>Open in Browser in Background</key>
+	<string>在后台浏览器中打开</string>
+	<key>Open in Browser in Foreground</key>
+	<string>在前台浏览器中打开</string>
+	<key>Overwrite</key>
+	<string>覆盖</string>
+	<key>Password</key>
+	<string>密码</string>
+	<key>Pending</key>
+	<string>等待中</string>
+	<key>Preview</key>
+	<string>预览</string>
+	<key>Preview with Feed Icon</key>
+	<string>预览及订阅源图标</string>
+	<key>Preview with Feed Icon and Thumbnail</key>
+	<string>预览、订阅源图标及缩略图</string>
+	<key>Preview with Thumbnail</key>
+	<string>预览及缩略图</string>
+	<key>Previous Article</key>
+	<string>上一篇文章</string>
+	<key>Processing - Reader View</key>
+	<string>处理中 - 阅读器视图</string>
+	<key>Read</key>
+	<string>已读</string>
+	<key>Read Articles Filter</key>
+	<string>已读文章过滤器</string>
+	<key>Read Content Deleted</key>
+	<string>已删除的已读内容</string>
+	<key>Reader View</key>
+	<string>阅读器视图</string>
+	<key>Refresh</key>
+	<string>刷新</string>
+	<key>Refresh Scan</key>
+	<string>重新扫描</string>
+	<key>Refresh to Clear Read Articles</key>
+	<string>刷新以清除已读文章</string>
+	<key>Release Notes</key>
+	<string>发行说明</string>
+	<key>Remove</key>
+	<string>移除</string>
+	<key>Remove Account</key>
+	<string>移除账户</string>
+	<key>Rename</key>
+	<string>重新命名</string>
+	<key>Rename %@ to:</key>
+	<string>将 %@ 重新命名为：</string>
+	<key>Rename “%@”</key>
+	<string>重新命名“%@”</string>
+	<key>Return to Previous Scan Results</key>
+	<string>返回上次扫描结果</string>
+	<key>Rows</key>
+	<string>行数</string>
+	<key>Running</key>
+	<string>运行中</string>
+	<key>Scan completed.</key>
+	<string>扫描完成。</string>
+	<key>Scan failed.</key>
+	<string>扫描失败。</string>
+	<key>Scan failed. Numbers are incomplete.</key>
+	<string>扫描失败，统计数据不完整。</string>
+	<key>Scanning</key>
+	<string>正在扫描</string>
+	<key>Scanning iCloud storage</key>
+	<string>正在扫描 iCloud 存储空间</string>
+	<key>Scroll Down</key>
+	<string>向下滚动</string>
+	<key>Scroll Up</key>
+	<string>向上滚动</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search Articles</key>
+	<string>搜索文章</string>
+	<key>Search: </key>
+	<string>搜索：</string>
+	<key>Search: %@</key>
+	<string>搜索：%@</string>
+	<key>See articles in  “%@”</key>
+	<string>查看“%@”中的文章</string>
+	<key>See first unread article</key>
+	<string>查看第一篇未读文章</string>
+	<key>Select Next Down</key>
+	<string>选择下一项</string>
+	<key>Select Next Up</key>
+	<string>选择上一项</string>
+	<key>Select “%@” in Sidebar</key>
+	<string>在边栏中选择“%@”</string>
+	<key>Selected - Filter Read Articles</key>
+	<string>已选中 - 筛除已读文章</string>
+	<key>Selected - Filter Read Feeds</key>
+	<string>已选中 - 筛除已读订阅源</string>
+	<key>Selected - Mark Article Unread</key>
+	<string>已选中 - 将文章标为未读</string>
+	<key>Selected - Reader View</key>
+	<string>已选中 - 阅读器视图</string>
+	<key>Selected - Star Article</key>
+	<string>已选中 - 添加文章星标</string>
+	<key>Self-hosted</key>
+	<string>自托管</string>
+	<key>Self-hosted accounts sync your feeds across all your devices</key>
+	<string>自托管账户可跨所有设备同步订阅源</string>
+	<key>Self-hosted accounts sync your feeds across all your devices.</key>
+	<string>自托管账户可跨所有设备同步订阅源。</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Share</key>
+	<string>共享</string>
+	<key>Share Stats</key>
+	<string>共享统计</string>
+	<key>Share…</key>
+	<string>共享…</string>
+	<key>Show</key>
+	<string>显示</string>
+	<key>Show All Unread</key>
+	<string>显示所有未读</string>
+	<key>Show Feed Article</key>
+	<string>显示订阅源文章</string>
+	<key>Show Feed Icons</key>
+	<string>显示订阅源图标</string>
+	<key>Show Previews in Context Menus</key>
+	<string>在快捷菜单中显示预览</string>
+	<key>Show Read Articles</key>
+	<string>显示已读文章</string>
+	<key>Show Read Feeds</key>
+	<string>显示已读订阅源</string>
+	<key>Show Reader View</key>
+	<string>显示阅读器视图</string>
+	<key>Show Sidebar</key>
+	<string>显示边栏</string>
+	<key>Show Starred</key>
+	<string>显示星标文章</string>
+	<key>Show Status Bar</key>
+	<string>显示状态栏</string>
+	<key>Show Theme Menu in Status Bar</key>
+	<string>在状态栏中显示主题菜单</string>
+	<key>Show Today</key>
+	<string>显示今天</string>
+	<key>Show Website</key>
+	<string>显示网站</string>
+	<key>Show dot</key>
+	<string>显示圆点</string>
+	<key>Show feeds that haven’t updated in…</key>
+	<string>显示在指定时间内未更新的订阅源…</string>
+	<key>Shows current activity</key>
+	<string>显示当前活动</string>
+	<key>Shows the whole title, up to %d lines.</key>
+	<string>显示完整标题，最多 %d 行。</string>
+	<key>Sidebar</key>
+	<string>边栏</string>
+	<key>Sign Up Here</key>
+	<string>在此注册</string>
+	<key>Sign in to your BazQux account and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have a BazQux account?</key>
+	<string>登录你的 BazQux 账户，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 BazQux 账户？</string>
+	<key>Sign in to your BazQux account.</key>
+	<string>登录你的 BazQux 账户。</string>
+	<key>Sign in to your Feedbin account and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have a Feedbin account?</key>
+	<string>登录你的 Feedbin 账户，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 Feedbin 账户？</string>
+	<key>Sign in to your Feedbin account.</key>
+	<string>登录你的 Feedbin 账户。</string>
+	<key>Sign in to your FreshRSS account.</key>
+	<string>登录你的 FreshRSS 账户。</string>
+	<key>Sign in to your FreshRSS instance and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have a FreshRSS instance?</key>
+	<string>登录你的 FreshRSS 实例，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 FreshRSS 实例？</string>
+	<key>Sign in to your Inoreader account and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have an Inoreader account?</key>
+	<string>登录你的 Inoreader 账户，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 Inoreader 账户？</string>
+	<key>Sign in to your Inoreader account.</key>
+	<string>登录你的 Inoreader 账户。</string>
+	<key>Sign in to your NewsBlur account and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have a NewsBlur account?</key>
+	<string>登录你的 NewsBlur 账户，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 NewsBlur 账户？</string>
+	<key>Sign in to your NewsBlur account.</key>
+	<string>登录你的 NewsBlur 账户。</string>
+	<key>Sign in to your The Old Reader account and sync your feeds across your devices. Your username and password will be encrypted and stored in Keychain.
+
+Don’t have a The Old Reader account?</key>
+	<string>登录你的 The Old Reader 账户，在设备之间同步订阅源。用户名和密码将加密并存储在钥匙串中。
+
+没有 The Old Reader 账户？</string>
+	<key>Sign in to your The Old Reader account.</key>
+	<string>登录你的 The Old Reader 账户。</string>
+	<key>Small</key>
+	<string>小</string>
+	<key>Smart Feed Inspector</key>
+	<string>智能订阅源检查器</string>
+	<key>Smart Feeds</key>
+	<string>智能订阅源</string>
+	<key>Some content, such as videos and embedded social media posts, may require JavaScript to work correctly.</key>
+	<string>部分内容（例如视频及嵌入的社交媒体帖子）可能需要 JavaScript 才能正常显示。</string>
+	<key>Sort Oldest to Newest</key>
+	<string>按从旧到新排序</string>
+	<key>Star</key>
+	<string>添加星标</string>
+	<key>Star Article</key>
+	<string>为文章添加星标</string>
+	<key>Starred</key>
+	<string>星标文章</string>
+	<key>Status Bar</key>
+	<string>状态栏</string>
+	<key>Status Records</key>
+	<string>状态记录</string>
+	<key>Statuses</key>
+	<string>状态</string>
+	<key>Swipe Between Articles</key>
+	<string>轻扫切换文章</string>
+	<key>Swipe a feed to show the action menu and delete button.</key>
+	<string>轻扫订阅源以显示操作菜单和删除按钮。</string>
+	<key>Sync Content of Unread Articles</key>
+	<string>同步未读文章内容</string>
+	<key>Sync content of unread articles</key>
+	<string>同步未读文章内容</string>
+	<key>Syncing article content increases iCloud storage use, sync time, and battery use.
+
+Article status and the content of starred articles are always synced.</key>
+	<string>同步文章内容会增加 iCloud 存储空间、同步时间和电池用量。
+
+文章状态及星标文章内容始终会同步。</string>
+	<key>System</key>
+	<string>跟随系统</string>
+	<key>System Default (%@)</key>
+	<string>系统默认（%@）</string>
+	<key>Tap the article top bar to enter Full Screen. Tap the top or bottom to exit.</key>
+	<string>轻点文章顶部栏进入全屏，再轻点顶部或底部退出。</string>
+	<key>Thanks to Sheila and my family; thanks to my friends in Seattle and around the globe; thanks to the ever-patient and ever-awesome NetNewsWire beta testers.
+
+Thanks to [Gus Mueller](https://shapeof.com/) for [FMDB](https://github.com/ccgus/fmdb) by [Flying Meat Software](http://flyingmeat.com/). Thanks to [GitHub](https://github.com) and [Discourse](https://discourse.com) for making open source collaboration easy and fun. Thanks to [Ben Ubois](https://benubois.com/) at [Feedbin](https://feedbin.com) for all the extra help with syncing and article rendering — and [for hosting the server for the Reader view](https://feedbin.com/blog/2019/03/11/the-future-of-full-content/).</key>
+	<string>感谢 Sheila 和我的家人，感谢我在西雅图和世界各地的朋友，也感谢一直耐心支持 NetNewsWire 的优秀测试者们。
+
+感谢 [Flying Meat Software](http://flyingmeat.com/) 的 [Gus Mueller](https://shapeof.com/) 提供 [FMDB](https://github.com/ccgus/fmdb)。感谢 [GitHub](https://github.com) 和 [Discourse](https://discourse.com) 让开源协作轻松有趣。感谢 [Feedbin](https://feedbin.com) 的 [Ben Ubois](https://benubois.com/) 在同步及文章渲染方面提供的大量帮助，以及[为阅读器视图托管服务器](https://feedbin.com/blog/2019/03/11/the-future-of-full-content/)。</string>
+	<key>The name can be anything you want. You can even use emoji. 🎸</key>
+	<string>名称可任意设置，甚至可以使用表情符号。🎸</string>
+	<key>The theme “%@” already exists. Overwrite it?</key>
+	<string>主题“%@”已存在。要覆盖吗？</string>
+	<key>The theme “%@” has been installed.</key>
+	<string>主题“%@”已安装。</string>
+	<key>Theme</key>
+	<string>主题</string>
+	<key>Theme Error</key>
+	<string>主题错误</string>
+	<key>Theme installed</key>
+	<string>主题已安装</string>
+	<key>Themes</key>
+	<string>主题</string>
+	<key>Themes Gallery</key>
+	<string>主题库</string>
+	<key>There are no accounts to add the feed to.</key>
+	<string>没有可添加此订阅源的账户。</string>
+	<key>There is already a Feedbin account with that username created.</key>
+	<string>已存在使用此用户名的 Feedbin 账户。</string>
+	<key>There is already a NewsBlur account with that username created.</key>
+	<string>已存在使用此用户名的 NewsBlur 账户。</string>
+	<key>There is already an account of that type with that username created.</key>
+	<string>已存在使用此用户名的同类型账户。</string>
+	<key>There is already an account of this type with that username created.</key>
+	<string>已存在使用此用户名的同类型账户。</string>
+	<key>This device cannot send emails.</key>
+	<string>此设备无法发送电子邮件。</string>
+	<key>This may take several minutes.</key>
+	<string>这可能需要几分钟。</string>
+	<key>This theme cannot be used because of data corruption in the Info.plist: %@.</key>
+	<string>Info.plist 中的数据已损坏，无法使用此主题：%@。</string>
+	<key>This theme cannot be used because the key “%@” is not found in the Info.plist.</key>
+	<string>Info.plist 中缺少键“%@”，无法使用此主题。</string>
+	<key>This theme cannot be used because the type “%@” is mismatched in the Info.plist.</key>
+	<string>Info.plist 中的类型“%@”不匹配，无法使用此主题。</string>
+	<key>This theme cannot be used because the value “%@” is not found in the Info.plist.</key>
+	<string>Info.plist 中缺少值“%@”，无法使用此主题。</string>
+	<key>This will delete any not-starred content records.
+
+This may take several minutes.</key>
+	<string>此操作将删除所有未添加星标的内容记录。
+
+这可能需要几分钟。</string>
+	<key>This will delete any read content records.
+
+This may take several minutes.</key>
+	<string>此操作将删除所有已读内容记录。
+
+这可能需要几分钟。</string>
+	<key>This will delete:</key>
+	<string>此操作将删除：</string>
+	<key>Thumbnails</key>
+	<string>缩略图</string>
+	<key>Timeline</key>
+	<string>时间线</string>
+	<key>Timeline Separator</key>
+	<string>时间线分隔线</string>
+	<key>Title</key>
+	<string>标题</string>
+	<key>Title (Optional)</key>
+	<string>标题（可选）</string>
+	<key>Title and Preview</key>
+	<string>标题及预览</string>
+	<key>To add an account to NetNewsWire,
+click its icon above.
+
+Or click the + button in the lower left.</key>
+	<string>要添加账户，请点击上方的账户图标。
+
+或点击左下角的 + 按钮。</string>
+	<key>To enable notifications, open Notifications in System Preferences, then find NetNewsWire in the list.</key>
+	<string>要启用通知，请打开系统偏好设置中的“通知”，然后在列表中找到 NetNewsWire。</string>
+	<key>Today</key>
+	<string>今天</string>
+	<key>Toggle Read Articles Filter</key>
+	<string>切换已读文章过滤器</string>
+	<key>Toggle Read Feeds Filter</key>
+	<string>切换已读订阅源过滤器</string>
+	<key>Toggle Read Status</key>
+	<string>切换已读状态</string>
+	<key>Toggle Reader View</key>
+	<string>切换阅读器视图</string>
+	<key>Toggle Sidebar</key>
+	<string>切换边栏</string>
+	<key>Toggle Starred Status</key>
+	<string>切换星标状态</string>
+	<key>Total</key>
+	<string>总计</string>
+	<key>Totals</key>
+	<string>总计</string>
+	<key>Troubleshooting</key>
+	<string>故障排除</string>
+	<key>Type:</key>
+	<string>类型：</string>
+	<key>URL</key>
+	<string>URL</string>
+	<key>Unable to Add Feed</key>
+	<string>无法添加订阅源</string>
+	<key>Unknown</key>
+	<string>未知</string>
+	<key>Unread</key>
+	<string>未读</string>
+	<key>Unread Content Deleted</key>
+	<string>已删除的未读内容</string>
+	<key>Unread Counts</key>
+	<string>未读数量</string>
+	<key>Unrecognized account type.</key>
+	<string>无法识别的账户类型。</string>
+	<key>Unstar</key>
+	<string>取消星标</string>
+	<key>Unstarred</key>
+	<string>未添加星标</string>
+	<key>Untitled</key>
+	<string>未命名</string>
+	<key>Update</key>
+	<string>更新</string>
+	<key>Update Credentials</key>
+	<string>更新登录凭据</string>
+	<key>Update your Feedbin account credentials.</key>
+	<string>更新你的 Feedbin 账户登录凭据。</string>
+	<key>Update your NewsBlur account credentials.</key>
+	<string>更新你的 NewsBlur 账户登录凭据。</string>
+	<key>Updated %@</key>
+	<string>更新于 %@</string>
+	<key>Updated Just Now</key>
+	<string>刚刚更新</string>
+	<key>Updating…</key>
+	<string>正在更新…</string>
+	<key>Use iCloud</key>
+	<string>使用 iCloud</string>
+	<key>Username and password are required.</key>
+	<string>需要用户名和密码。</string>
+	<key>Username or Email</key>
+	<string>用户名或电子邮件地址</string>
+	<key>Username required.</key>
+	<string>需要用户名。</string>
+	<key>Username, password, and API URL are required.</key>
+	<string>需要用户名、密码和 API URL。</string>
+	<key>Vacuum Databases</key>
+	<string>压缩数据库</string>
+	<key>Vacuuming may make databases faster.</key>
+	<string>压缩数据库可能有助于提高运行速度。</string>
+	<key>Waiting for access to Feedly</key>
+	<string>正在等待 Feedly 授权</string>
+	<key>We were unable to process the selected file.  Please ensure that it is a properly formatted OPML file.</key>
+	<string>无法处理所选文件。请确认该文件为格式正确的 OPML 文件。</string>
+	<key>Web</key>
+	<string>网络</string>
+	<key>Web accounts sync your feeds across all your devices</key>
+	<string>网络账户可跨所有设备同步订阅源</string>
+	<key>Web accounts sync your feeds across all your devices.</key>
+	<string>网络账户可跨所有设备同步订阅源。</string>
+	<key>You can enable NetNewsWire notifications in System Preferences.</key>
+	<string>你可以在系统偏好设置中启用 NetNewsWire 通知。</string>
+	<key>You can turn this confirmation off in Settings.</key>
+	<string>你可以在设置中关闭此确认提示。</string>
+	<key>You must have at least one active account.</key>
+	<string>至少需要一个已启用的账户。</string>
+	<key>Your iCloud account syncs your feeds across your Mac and iOS devices</key>
+	<string>你的 iCloud 账户将在 Mac 和 iOS 设备之间同步订阅源</string>
+	<key>Your iCloud account syncs your feeds across your Mac and iOS devices.</key>
+	<string>你的 iCloud 账户将在 Mac 和 iOS 设备之间同步订阅源。</string>
+	<key>Z to A</key>
+	<string>Z 到 A</string>
+	<key>[netnewswire.com](https://netnewswire.com/)</key>
+	<string>[netnewswire.com](https://netnewswire.com/)</string>
+	<key>^[%lld folder](inflect: true), ^[%lld feed](inflect: true)</key>
+	<string>%lld 个文件夹，%lld 个订阅源</string>
+	<key>from cache</key>
+	<string>来自缓存</string>
+	<key>https://fresh.rss.net/api/greader.php</key>
+	<string>https://fresh.rss.net/api/greader.php</string>
+	<key>iCloud</key>
+	<string>iCloud</string>
+	<key>iCloud Storage Stats</key>
+	<string>iCloud 存储统计</string>
+	<key>iCloud storage cleanup completed.</key>
+	<string>iCloud 存储空间清理完成。</string>
+	<key>read content record</key>
+	<string>已读内容记录</string>
+	<key>read content records</key>
+	<string>已读内容记录</string>
+	<key>timeline.column.starred</key>
+	<string>星标文章</string>
+	<key>timeline.column.unread</key>
+	<string>未读</string>
+	<key>unread</key>
+	<string>未读</string>
+	<key>unread content record</key>
+	<string>未读内容记录</string>
+	<key>unread content records</key>
+	<string>未读内容记录</string>
+</dict>
+</plist>

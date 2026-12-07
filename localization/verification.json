@@ -1,0 +1,135 @@
+{
+  "version": "7.3.1",
+  "bundle_id": "com.ranchero.NetNewsWire-Evergreen",
+  "generated_files": {
+    "Contents/Resources/zh-Hans.lproj/MainMenu.strings": 140,
+    "Contents/Resources/zh-Hans.lproj/GeneralPreferencesView.strings": 21,
+    "Contents/Resources/zh-Hans.lproj/AppearancePreferencesView.strings": 27,
+    "Contents/Resources/zh-Hans.lproj/AdvancedPreferencesView.strings": 10,
+    "Contents/Resources/zh-Hans.lproj/TimelinePreferencesView.strings": 34,
+    "Contents/Resources/zh-Hans.lproj/AccountStatsWindow.strings": 12,
+    "Contents/Resources/zh-Hans.lproj/ActivityLogWindow.strings": 3,
+    "Contents/Resources/zh-Hans.lproj/CurrentActivityWindow.strings": 5,
+    "Contents/Resources/zh-Hans.lproj/DinosaursWindow.strings": 12,
+    "Contents/Resources/zh-Hans.lproj/ErrorLogWindow.strings": 3,
+    "Contents/Resources/zh-Hans.lproj/FeedInspector.strings": 4,
+    "Contents/Resources/zh-Hans.lproj/NothingInspector.strings": 2,
+    "Contents/Resources/zh-Hans.lproj/SidebarView.strings": 1,
+    "Contents/Resources/zh-Hans.lproj/TimelineContainerView.strings": 8,
+    "Contents/Resources/zh-Hans.lproj/Localizable.strings": 485,
+    "Contents/Resources/ActivityLog_ActivityLog.bundle/Contents/Resources/zh-Hans.lproj/Localizable.strings": 42,
+    "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.strings": 1,
+    "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.stringsdict": 1
+  },
+  "official_files_checked": [
+    {
+      "path": "Resources/en.lproj/Localizable.strings",
+      "entries": 2,
+      "missing": 0
+    },
+    {
+      "path": "Resources/en.lproj/DefaultAccountNames.strings",
+      "entries": 1,
+      "missing": 0
+    },
+    {
+      "path": "Resources/en.lproj/DefaultAccountNames.stringsdict",
+      "entries": 1,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/MainMenu.strings",
+      "entries": 137,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/DinosaursWindow.strings",
+      "entries": 12,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/ErrorLogWindow.strings",
+      "entries": 3,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/ActivityLogWindow.strings",
+      "entries": 3,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/AccountStatsWindow.strings",
+      "entries": 12,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/AppearancePreferencesView.strings",
+      "entries": 8,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/SidebarView.strings",
+      "entries": 1,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/FeedInspector.strings",
+      "entries": 4,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/Localizable.strings",
+      "entries": 41,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/GeneralPreferencesView.strings",
+      "entries": 20,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/NothingInspector.strings",
+      "entries": 2,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/DefaultAccountNames.strings",
+      "entries": 1,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/DefaultAccountNames.stringsdict",
+      "entries": 1,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/TimelineContainerView.strings",
+      "entries": 8,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/AdvancedPreferencesView.strings",
+      "entries": 10,
+      "missing": 0
+    },
+    {
+      "path": "Resources/es.lproj/CurrentActivityWindow.strings",
+      "entries": 5,
+      "missing": 0
+    },
+    {
+      "path": "Resources/ActivityLog_ActivityLog.bundle/Contents/Resources/es.lproj/Localizable.strings",
+      "entries": 26,
+      "missing": 0
+    }
+  ],
+  "official_entries_including_duplicates": 298,
+  "missing": 0,
+  "notes": [
+    "Shared catalog English values matched against upstream 485 nonempty entry hashes with no collisions among candidate terms; 5 symbolic keys resolved from upstream source.",
+    "NIB IDs mapped from exact tagged catalogs.",
+    "The English device-specific account rule was retained in shape and translated.",
+    "Output UTF-8 XML plist, with matching encoding declaration.",
+    "No executable, signature or installed application modified; runtime verification pending."
+  ]
+}

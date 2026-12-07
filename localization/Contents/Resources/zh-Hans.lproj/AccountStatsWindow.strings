@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>0cO-dq-wRh.headerCell.title</key>
+	<string>星标文章</string>
+	<key>1Nz-s2-tlh.title</key>
+	<string>刷新</string>
+	<key>5F9-ka-Ic8.headerCell.title</key>
+	<string>订阅源</string>
+	<key>A8s-1h-rFK.headerCell.title</key>
+	<string>文章</string>
+	<key>JJX-19-V6q.headerCell.title</key>
+	<string>状态</string>
+	<key>JLZ-2v-hkU.headerCell.title</key>
+	<string>账户</string>
+	<key>Jvt-nt-V8z.headerCell.title</key>
+	<string>文件夹</string>
+	<key>KiW-Nc-bVK.title</key>
+	<string>压缩数据库</string>
+	<key>QvC-M9-y7g.title</key>
+	<string>账户统计</string>
+	<key>RQ5-kB-Icw.headerCell.title</key>
+	<string>未读</string>
+	<key>el9-XU-UyQ.headerCell.title</key>
+	<string>数据库</string>
+	<key>xwg-oc-6B1.title</key>
+	<string>压缩数据库可能有助于提高运行速度。</string>
+</dict>
+</plist>

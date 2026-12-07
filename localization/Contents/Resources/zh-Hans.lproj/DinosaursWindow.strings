@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>20O-mq-mzx.title</key>
+	<string>前往订阅源</string>
+	<key>3a0-Nt-hom.title</key>
+	<string>显示在指定时间内未更新的订阅源</string>
+	<key>5W5-R7-HYY.title</key>
+	<string>拷贝订阅源 URL</string>
+	<key>5c9-4X-Ee3.title</key>
+	<string>打开主页</string>
+	<key>CFC-G6-8mQ.title</key>
+	<string>个月</string>
+	<key>FTr-7I-PML.headerCell.title</key>
+	<string>账户</string>
+	<key>Kg1-WV-eCn.headerCell.title</key>
+	<string>URL</string>
+	<key>QvC-M9-y7g.title</key>
+	<string>长期未更新</string>
+	<key>agO-2P-t0w.title</key>
+	<string>删除</string>
+	<key>fXG-dM-Rac.headerCell.title</key>
+	<string>订阅源</string>
+	<key>ibd-OR-6eM.headerCell.title</key>
+	<string>最近文章</string>
+	<key>w3f-qj-qKv.headerCell.title</key>
+	<string>最近响应</string>
+</dict>
+</plist>

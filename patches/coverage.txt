@@ -1,0 +1,13 @@
+Baseline: mac-7.3.1
+Catalogs: 17
+Catalog keys: 811
+Skipped by upstream metadata / empty key: 2
+Eligible keys checked by source value hash: 809
+MainMenu.xcstrings: 140/140 matched
+Shared/Localizable.xcstrings: 485/485 matched (1 empty key skipped)
+Other catalogs: 184/184 matched (1 stale key skipped)
+Dictionary distinct entries: 659
+Placeholder / variable / URL multiset checks: PASS
+Synthetic catalog preservation and device-variation tests: PASS
+Synthetic Xcode knownRegions test: PASS
+Actual source application / macOS build / UI test: NOT RUN

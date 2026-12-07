@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>6NK-Ql-drk.title</key>
+	<string>添加</string>
+	<key>8ca-Qp-BkT.title</key>
+	<string>名称：</string>
+	<key>8jE-9v-BT2.title</key>
+	<string>URL：</string>
+	<key>Dop-HC-6Q9.title</key>
+	<string>取消</string>
+	<key>Kwx-7B-CIu.title</key>
+	<string>文件夹：</string>
+	<key>QvC-M9-y7g.title</key>
+	<string>添加订阅源</string>
+	<key>pLP-pL-5R5.placeholderString</key>
+	<string>选填</string>
+	<key>wKl-a9-7FY.title</key>
+	<string>打开订阅源目录</string>
+</dict>
+</plist>

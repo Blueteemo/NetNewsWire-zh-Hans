@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Bw5-c7-yDX.title</key>
+	<string>接收新文章通知</string>
+	<key>Fg8-rA-G5J.title</key>
+	<string>主页</string>
+	<key>aRe-yV-R0h.title</key>
+	<string>始终使用阅读器视图</string>
+	<key>zzB-rX-1dK.title</key>
+	<string>订阅源</string>
+</dict>
+</plist>

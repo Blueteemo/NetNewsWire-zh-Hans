@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>40c-kt-vhO.title</key>
+	<string>降序</string>
+	<key>4BZ-ya-evy.title</key>
+	<string>排序</string>
+	<key>pMf-da-001.title</key>
+	<string>日期</string>
+	<key>pMf-fe-002.title</key>
+	<string>订阅源</string>
+	<key>pMf-st-005.title</key>
+	<string>星标文章</string>
+	<key>pMf-ti-003.title</key>
+	<string>标题</string>
+	<key>pMf-un-004.title</key>
+	<string>未读</string>
+	<key>sOF-Ez-vIL.title</key>
+	<string>升序</string>
+</dict>
+</plist>

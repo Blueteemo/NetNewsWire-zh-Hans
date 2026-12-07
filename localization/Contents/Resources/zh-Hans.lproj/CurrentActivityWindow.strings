@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>2tU-5T-uVX.headerCell.title</key>
+	<string>来源</string>
+	<key>3gn-ze-9Iw.title</key>
+	<string>活动日志</string>
+	<key>QvC-M9-y7g.title</key>
+	<string>当前活动</string>
+	<key>WdD-T6-KBR.headerCell.title</key>
+	<string>活动</string>
+	<key>bqz-DW-5Ae.title</key>
+	<string>错误日志</string>
+</dict>
+</plist>

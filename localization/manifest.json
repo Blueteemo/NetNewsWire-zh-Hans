@@ -1,0 +1,179 @@
+{
+  "Contents/Resources/zh-Hans.lproj/MainMenu.strings": {
+    "entries": 140,
+    "sha256": "bd03e69cd451649c8671092c62d3b6d50db397ae6f09d205c14ef8cb6292ea12"
+  },
+  "Contents/Resources/zh-Hans.lproj/GeneralPreferencesView.strings": {
+    "entries": 21,
+    "sha256": "e74546049b213f3060fe84c5440febd32167f4fd33e3511ae6ea1cc756c5d1d2"
+  },
+  "Contents/Resources/zh-Hans.lproj/AppearancePreferencesView.strings": {
+    "entries": 27,
+    "sha256": "d9883d7c85fa807a52341a22e8149298a07ad7920e55c6a040cb7a8b529f7919"
+  },
+  "Contents/Resources/zh-Hans.lproj/AdvancedPreferencesView.strings": {
+    "entries": 10,
+    "sha256": "c7a08b27a448eb06413aa1adcaba358b1937d2e2cabbe7a66c1f7a5918e76ce8"
+  },
+  "Contents/Resources/zh-Hans.lproj/TimelinePreferencesView.strings": {
+    "entries": 34,
+    "sha256": "5abb8144d477cf4ec1539839b7c5d84d1a726f3166561306fd7a4dccbb15ad7f"
+  },
+  "Contents/Resources/zh-Hans.lproj/AccountStatsWindow.strings": {
+    "entries": 12,
+    "sha256": "b05b0ea2e21ea1f12955090dcfc9dcec5aaff92576c153fb0d73574f276ee3ba"
+  },
+  "Contents/Resources/zh-Hans.lproj/ActivityLogWindow.strings": {
+    "entries": 3,
+    "sha256": "580b9e9ea7fe45cd92e32b332c5801a016cf01cc1a52dbbd2042e2825f238499"
+  },
+  "Contents/Resources/zh-Hans.lproj/CurrentActivityWindow.strings": {
+    "entries": 5,
+    "sha256": "9c2ec25444408034a21a7a10ca7f6a792ed5238c8879931cae67dd1648f60963"
+  },
+  "Contents/Resources/zh-Hans.lproj/DinosaursWindow.strings": {
+    "entries": 12,
+    "sha256": "6f6fd3edd2d471d5f02c98cb4bcbadcbb4960a498ce92402f9f7da1ac1c53e3f"
+  },
+  "Contents/Resources/zh-Hans.lproj/ErrorLogWindow.strings": {
+    "entries": 3,
+    "sha256": "ab80b64d5bb7a68405c34166c145bd451941c308cf79a14f0e723a96d17b6e16"
+  },
+  "Contents/Resources/zh-Hans.lproj/FeedInspector.strings": {
+    "entries": 4,
+    "sha256": "b0b1b003533dc4f0918e1df9ac45ac058553cfe09f4bdcbedcac0bc6f627766d"
+  },
+  "Contents/Resources/zh-Hans.lproj/NothingInspector.strings": {
+    "entries": 2,
+    "sha256": "8fe3eaabcc986c5be8c97bfbeeb3f2b2aea25c7e90745912a34b66d33f48d082"
+  },
+  "Contents/Resources/zh-Hans.lproj/SidebarView.strings": {
+    "entries": 1,
+    "sha256": "ce1dadfa6bd4cd9278cc37531083a070192e1b8bdf7d009e17d849baa942777f"
+  },
+  "Contents/Resources/zh-Hans.lproj/TimelineContainerView.strings": {
+    "entries": 8,
+    "sha256": "d63e04c600917fc0ea05095330fd79f2daebb98920eba77acc4f8907181bcb3f"
+  },
+  "Contents/Resources/zh-Hans.lproj/Localizable.strings": {
+    "entries": 485,
+    "sha256": "2e8dafdb63a067d57c9c498abdf5884409828fe868e3dac6ae3748ef7633b86f"
+  },
+  "Contents/Resources/ActivityLog_ActivityLog.bundle/Contents/Resources/zh-Hans.lproj/Localizable.strings": {
+    "entries": 42,
+    "sha256": "4b7af167e16ccfe50df62f520de82f85c11a7268dd220b5308f1cb8ae268ff9c"
+  },
+  "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.strings": {
+    "entries": 1,
+    "sha256": "54645253bacfa5d9907d2bb2b19d9a2a5fb2031df9a92572b5435a189b44492e"
+  },
+  "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.stringsdict": {
+    "entries": 1,
+    "sha256": "28f4c54c9774352167b5d28ce13582f2b40c3ace4891dc13330ff1fc524395ee"
+  },
+  "files": {
+    "Contents/Resources/ActivityLog_ActivityLog.bundle/Contents/Resources/zh-Hans.lproj/Localizable.strings": {
+      "entries": 42,
+      "sha256": "4b7af167e16ccfe50df62f520de82f85c11a7268dd220b5308f1cb8ae268ff9c"
+    },
+    "Contents/Resources/zh-Hans.lproj/AccountStatsWindow.strings": {
+      "entries": 12,
+      "sha256": "b05b0ea2e21ea1f12955090dcfc9dcec5aaff92576c153fb0d73574f276ee3ba"
+    },
+    "Contents/Resources/zh-Hans.lproj/ActivityLogWindow.strings": {
+      "entries": 3,
+      "sha256": "580b9e9ea7fe45cd92e32b332c5801a016cf01cc1a52dbbd2042e2825f238499"
+    },
+    "Contents/Resources/zh-Hans.lproj/AddFeedFromListSheet.strings": {
+      "entries": 5,
+      "sha256": "e020acd12aa36735739535d2f24d90778d3cc0ed1b1f9ea69859fb8ad14f395f"
+    },
+    "Contents/Resources/zh-Hans.lproj/AddFeedSheet.strings": {
+      "entries": 8,
+      "sha256": "4ccae0df8203a3e87606636370bbb991c367dfe8ecdf9e13edb38bb4a0587a91"
+    },
+    "Contents/Resources/zh-Hans.lproj/AddFolderSheet.strings": {
+      "entries": 5,
+      "sha256": "23980afbb7be0aef288a295c12731e0c5f09d94103c2c3dda249a2522aef3bfd"
+    },
+    "Contents/Resources/zh-Hans.lproj/AdvancedPreferencesView.strings": {
+      "entries": 10,
+      "sha256": "c7a08b27a448eb06413aa1adcaba358b1937d2e2cabbe7a66c1f7a5918e76ce8"
+    },
+    "Contents/Resources/zh-Hans.lproj/AppearancePreferencesView.strings": {
+      "entries": 27,
+      "sha256": "d9883d7c85fa807a52341a22e8149298a07ad7920e55c6a040cb7a8b529f7919"
+    },
+    "Contents/Resources/zh-Hans.lproj/CrashReporterWindow.strings": {
+      "entries": 8,
+      "sha256": "0b10c2a6d281f92590a0bf73ea4949adc6b8216333c80cc4bc8ccc0d11db94d2"
+    },
+    "Contents/Resources/zh-Hans.lproj/Credits.rtf": {
+      "entries": 0,
+      "sha256": "c3b176858604bd3458e7312a9d57f34f2f0509ce344ecc1fbe94fd85b45076b3"
+    },
+    "Contents/Resources/zh-Hans.lproj/CurrentActivityWindow.strings": {
+      "entries": 5,
+      "sha256": "9c2ec25444408034a21a7a10ca7f6a792ed5238c8879931cae67dd1648f60963"
+    },
+    "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.strings": {
+      "entries": 1,
+      "sha256": "54645253bacfa5d9907d2bb2b19d9a2a5fb2031df9a92572b5435a189b44492e"
+    },
+    "Contents/Resources/zh-Hans.lproj/DefaultAccountNames.stringsdict": {
+      "entries": 1,
+      "sha256": "28f4c54c9774352167b5d28ce13582f2b40c3ace4891dc13330ff1fc524395ee"
+    },
+    "Contents/Resources/zh-Hans.lproj/DinosaursWindow.strings": {
+      "entries": 12,
+      "sha256": "6f6fd3edd2d471d5f02c98cb4bcbadcbb4960a498ce92402f9f7da1ac1c53e3f"
+    },
+    "Contents/Resources/zh-Hans.lproj/ErrorLogWindow.strings": {
+      "entries": 3,
+      "sha256": "ab80b64d5bb7a68405c34166c145bd451941c308cf79a14f0e723a96d17b6e16"
+    },
+    "Contents/Resources/zh-Hans.lproj/FeedInspector.strings": {
+      "entries": 4,
+      "sha256": "b0b1b003533dc4f0918e1df9ac45ac058553cfe09f4bdcbedcac0bc6f627766d"
+    },
+    "Contents/Resources/zh-Hans.lproj/GeneralPreferencesView.strings": {
+      "entries": 21,
+      "sha256": "e74546049b213f3060fe84c5440febd32167f4fd33e3511ae6ea1cc756c5d1d2"
+    },
+    "Contents/Resources/zh-Hans.lproj/Localizable.strings": {
+      "entries": 485,
+      "sha256": "2e8dafdb63a067d57c9c498abdf5884409828fe868e3dac6ae3748ef7633b86f"
+    },
+    "Contents/Resources/zh-Hans.lproj/MainMenu.strings": {
+      "entries": 140,
+      "sha256": "bd03e69cd451649c8671092c62d3b6d50db397ae6f09d205c14ef8cb6292ea12"
+    },
+    "Contents/Resources/zh-Hans.lproj/NothingInspector.strings": {
+      "entries": 2,
+      "sha256": "8fe3eaabcc986c5be8c97bfbeeb3f2b2aea25c7e90745912a34b66d33f48d082"
+    },
+    "Contents/Resources/zh-Hans.lproj/RenameSheet.strings": {
+      "entries": 3,
+      "sha256": "49c6e6d7cd7e756227c94b88fa7c19979980d57f520b63558001176ec7017a0c"
+    },
+    "Contents/Resources/zh-Hans.lproj/SidebarView.strings": {
+      "entries": 1,
+      "sha256": "ce1dadfa6bd4cd9278cc37531083a070192e1b8bdf7d009e17d849baa942777f"
+    },
+    "Contents/Resources/zh-Hans.lproj/TimelineContainerView.strings": {
+      "entries": 8,
+      "sha256": "d63e04c600917fc0ea05095330fd79f2daebb98920eba77acc4f8907181bcb3f"
+    },
+    "Contents/Resources/zh-Hans.lproj/TimelinePreferencesView.strings": {
+      "entries": 34,
+      "sha256": "5abb8144d477cf4ec1539839b7c5d84d1a726f3166561306fd7a4dccbb15ad7f"
+    }
+  },
+  "base": "v7.3.1-zh.2",
+  "added_entries": 840,
+  "entry_breakdown": {
+    "verified_in_ui": 16,
+    "no_callsite_in_7_3_1": 5,
+    "unverifiable_crash_window": 8
+  }
+}
